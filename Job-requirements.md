@@ -2,13 +2,13 @@
 
 ## Key Responsibilities
 
-Define testing strategies by working with product, development and other teams across the company
-Develop detailed test plans per the specifications and execute test cases via a combination of automation or manual testing
-Triage integration issues reported by partners and field problems reported during real vehicle testing. Reproduce problems in house and assist the development team to identify root cause and solutions
-Escalate potential issues (Software, Hardware, Resources) to Project Manager / Exec team
-Track all necessary testing activities, including schedule, resources, and requirements, defects and resolution so that there is a clear alignment across key stakeholders
-Identify areas of improvements in test coverage, methodology and provide suggestions
-Act as the gatekeeper of each release and be the voice for customers and provide constructive feedback
+- Define testing strategies by working with product, development and other teams across the company
+- Develop detailed test plans per the specifications and execute test cases via a combination of automation or manual testing
+- Triage integration issues reported by partners and field problems reported during real vehicle testing. Reproduce problems in house and assist the development team to identify root cause and solutions
+- Escalate potential issues (Software, Hardware, Resources) to Project Manager / Exec team
+- Track all necessary testing activities, including schedule, resources, and requirements, defects and resolution so that there is a clear alignment across key stakeholders
+- Identify areas of improvements in test coverage, methodology and provide suggestions
+- Act as the gatekeeper of each release and be the voice for customers and provide constructive feedback
 
 ## Requirements
 
