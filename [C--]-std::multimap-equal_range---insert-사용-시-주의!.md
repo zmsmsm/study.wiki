@@ -17,7 +17,7 @@
   - insert될 때마다 종료 조건인 end interator가 새로 갱신된다. 따라서 iterator가 하나 증가해도 종료조건에 도달하지 못한다
     -> **무한루프발생!!**
 
-- 해결방법 : end iterator의 갱신을 막는다! std::next 를 이용해서 end iterator를 고정된 값으로 바꾼다.
+- **해결방법** : end iterator의 갱신을 막는다! std::next 를 이용해서 end iterator를 고정된 값으로 바꾼다.
 - 해결 코드
 ```
   - auto range = dict.equal_range(2);
