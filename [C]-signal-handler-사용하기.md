@@ -1,4 +1,11 @@
+### std::signal
+Sets the handler for signal sig. The signal handler can be set so that default handling will occur, signal is ignored, or a user-defined function is called.
 
+### abort
+Causes abnormal program termination unless SIGABRT is being caught by a signal handler passed to signal and the handler does not return.
+
+### signal macro constants
+SIGTERM, SIGSEGV, SIGINT, SIGILL, SIGABRT, SIGFPE
 
 
 ```
