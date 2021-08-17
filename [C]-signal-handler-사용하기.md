@@ -1,7 +1,7 @@
 
 
 
-'''
+```
 #include <csignal>
 #include <iostream>
 #include <cstdlib>
@@ -29,4 +29,4 @@ int main()
     std::abort();  // Raise SIGABRT
     std::cout << "This code is unreachable\n";
 }
-'''
+```
