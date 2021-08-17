@@ -13,3 +13,6 @@ https://tech.kakao.com/2016/04/21/closewait-timewait/
 
 ### TCP소켓 Half-close 기법
 https://sjh836.tistory.com/46
+
+### IPv4 TCP Socket, Listen 에서 Accept까지.. C 코드 자세히 분석
+https://charsyam.wordpress.com/2018/01/09/%EC%9E%85-%EA%B0%9C%EB%B0%9C-ipv4-tcp-socket-listen-%EC%97%90%EC%84%9C-accept-%EA%B9%8C%EC%A7%80/
