@@ -19,3 +19,7 @@ https://charsyam.wordpress.com/2018/01/09/%EC%9E%85-%EA%B0%9C%EB%B0%9C-ipv4-tcp-
 
 ### TCP Reset(Port used 내용 있음)
 https://blog.naver.com/PostView.naver?blogId=franken82&logNo=130142840455
+https://yangbongsoo.gitbook.io/study/connection_reset
+
+### shutdown()과 closesocket()
+https://chfhrqnfrhc.tistory.com/entry/%EC%86%8C%EC%BC%93-%EC%A2%85%EB%A3%8C
